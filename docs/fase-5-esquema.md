@@ -36,7 +36,7 @@
 ## Pendiente de verificar con las placas reales
 
 - Orden de pines de la ESP32-CAM, del adaptador BSS138 y del buck: se dibujó el orden habitual, pero varía entre fabricantes.
-- Bornas del módulo L298N (+12V / GND / +5V) y sus puentes.
+- ~~Bornas del módulo L298N~~ → confirmadas en el diagrama del fabricante (`references/vendor/README.md`). Al montar: **quitar los puentes ENA/ENB** y dejar puesto `5VEN`.
 - Regulador del Uno clónico (VIN).
 
 ## Siguientes pasos

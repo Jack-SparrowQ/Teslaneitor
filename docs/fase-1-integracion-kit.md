@@ -12,6 +12,8 @@
 
 ## 1. Recursos del fabricante: estado del análisis
 
+> **Actualizado 2026-10-29:** recursos descargados y analizados en `references/vendor/` (ver su `README.md`). Lo que sigue es el texto original.
+
 **No he podido analizarlos.** El código, los diagramas y los vídeos están detrás del código QR del paquete y no tengo acceso a ellos. Por eso:
 
 - La asignación de pines de la sección 3 es **[SUPUESTO]**: es la habitual en kits de este tipo, no la de tu kit.
@@ -147,7 +149,7 @@ Todas las masas van unidas (batería, L298N, buck, Uno, ESP32-CAM).
 
 ## 8. Pendiente
 
-1. Recursos del fabricante (código y diagrama) en `references/vendor/` → confirmar pines (sección 3).
+1. ~~Recursos del fabricante~~ → hecho 2026-10-29, ver `references/vendor/README.md`.
 2. Presupuesto y fecha de entrega.
 3. Aceptar la limitación de la sección 4: sin registro en la SD si la ESP32-CAM falla por completo.
 4. Aprobación de la compra de `electronics/bom.csv`.
