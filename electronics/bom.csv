@@ -12,7 +12,7 @@ Portapilas 6xAA,1,incluido,alimentacion,0,KIT,
 ESP32-CAM AI-Thinker (OV2640),1,propuesto,foto + SD + NTP + log,6-10,VERIFICAR,
 Programador ESP32-CAM-MB (USB),1,propuesto,programar ESP32-CAM,3-5,VERIFICAR,a veces viene junto con la ESP32-CAM
 Tarjeta microSD 4-8 GB FAT32,1,propuesto,fotos y log,4-8,VERIFICAR,especificacion: max 4 GB (B6; H5)
-Adaptador de nivel bidireccional BSS138 4 canales,1,propuesto,UART 5V <-> 3.3V,1-2,VERIFICAR,sustituye al divisor (H1)
+Adaptador de nivel bidireccional BSS138 4 canales,1,comprado,UART 5V <-> 3.3V,1-2,VERIFICAR,sustituye al divisor (H1)
 Convertidor buck a 5 V (p. ej. MP1584),1,propuesto,alimentacion ESP32-CAM,1-3,VERIFICAR,ajustar a 5.0 V con multimetro antes de conectar
 Condensador electrolitico 470 uF 16 V,1,propuesto,desacoplo ESP32-CAM,0.2,VERIFICAR,
 Condensador ceramico 100 nF,3,propuesto,desacoplo y filtro A0,0.1,VERIFICAR,
