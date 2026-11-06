@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "author": "Teslaneitor",
+  "editor": "wokwi",
+  "parts": [
+    { "type": "wokwi-arduino-uno", "id": "uno", "top": 0, "left": 0, "attrs": {} },
+    { "type": "wokwi-hc-sr04", "id": "sensor", "top": -160, "left": 40, "attrs": { "distance": "100" } },
+    { "type": "wokwi-pushbutton", "id": "inicio", "top": -80, "left": 300, "attrs": { "color": "green" } }
+  ],
+  "connections": [
+    [ "uno:5V", "sensor:VCC", "red", [] ],
+    [ "uno:GND.1", "sensor:GND", "black", [] ],
+    [ "uno:12", "sensor:TRIG", "green", [] ],
+    [ "uno:11", "sensor:ECHO", "orange", [] ],
+    [ "uno:4", "inicio:1.l", "blue", [] ],
+    [ "uno:GND.2", "inicio:2.l", "black", [] ]
+  ],
+  "dependencies": {}
+}

@@ -1,0 +1,5 @@
+# Simulación del entorno "banco" (compila antes con: pio run -e banco).
+[wokwi]
+version = 1
+firmware = ".pio/build/banco/firmware.hex"
+elf = ".pio/build/banco/firmware.elf"
